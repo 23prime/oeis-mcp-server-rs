@@ -99,7 +99,7 @@ jobs:
 
       - name: Run Claude to fix CI failures
         if: steps.find-pr.outputs.skip == 'false'
-        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298 # jactionlint ignore=agentic-actions
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298 # arbitre ignore=agentic-actions
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
