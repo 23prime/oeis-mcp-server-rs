@@ -15,7 +15,7 @@ minimum_release_age = "3d"
 node = "26"
 
 # Markdown
-markdownlint-cli2 = "0.24.2"
+markdownlint-cli2 = "0.25.0"
 
 # GitHub Actions
 arbitre = "3.0.0"
